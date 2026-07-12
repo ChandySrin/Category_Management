@@ -4,6 +4,8 @@ use App\Http\Controllers\CatagoryController;
 use App\Http\Controllers\CustomerController;
 use App\Http\Controllers\MovieController;
 use App\Http\Controllers\ProductController;
+use App\Http\Controllers\StudentController;
+
 use App\Http\Controllers\UserController;
 use App\Models\User;
 use Illuminate\Support\Facades\Route;
@@ -63,3 +65,20 @@ Route::put('/products/update/{id}', [ProductController::class, 'update'])
     ->name('products.update');
 Route::delete('/prodcuts/delete/{id}', [CatagoryController::class, 'delete'])
     ->name('produdcts.delete');
+
+
+
+// Student
+
+Route::get('/students', [StudentController::class, 'index'])
+    ->name('students.index');
+Route::get('/students/create', [StudentController::class, 'create'])
+    ->name('students.create');
+Route::post('/students/store', [StudentController::class, 'store'])
+    ->name('students.store');
+Route::get('/students/edit/{id}', [StudentController::class, 'edit'])
+    ->name('students.edit');
+Route::put('/students/update/{id}', [StudentController::class, 'update'])
+    ->name('students.update');
+Route::delete('/students/delete/{id}', [StudentController::class, 'delete'])
+    ->name('students.delete');

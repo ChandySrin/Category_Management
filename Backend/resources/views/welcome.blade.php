@@ -10,9 +10,8 @@
         <a href="/user">User</a>
         <a href="/product">Product</a>
         <a href="{{route("catagories.index")}}">Catagory</a>
+        <a href="{{route("students.index")}}">Student</a>
 
-        {{-- <li><a href="/customers">Customer</a></li>
-        <li><a href="/movies">Movie</a></li> --}}
 
     </ul>
 </body>

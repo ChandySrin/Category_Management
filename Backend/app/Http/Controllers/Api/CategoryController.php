@@ -104,7 +104,6 @@ class CategoryController extends Controller
         if (!array_key_exists('description', $data) && array_key_exists('dec', $data)) {
             $data['description'] = $data['dec'];
         }
-
         return $data;
     }
 
